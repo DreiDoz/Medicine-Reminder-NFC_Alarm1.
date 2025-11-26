@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="#DB9DF4C7"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/alarmText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textColor="#000000"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/deleteButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🗑️"
+        android:backgroundTint="@color/pink"
+        android:textColor="#FFFFFF"/>
+
+    <!-- ✅ Add this checkmark TextView (initially hidden) -->
+    <TextView
+        android:id="@+id/successCheck"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✅ Stopped"
+        android:textColor="#228B22"
+        android:textSize="14sp"
+        android:visibility="gone"
+        android:paddingStart="8dp"/>
+
+
+</LinearLayout>
